@@ -1,0 +1,16 @@
+services:
+  journal:
+    build: .
+    container_name: journal-app
+    restart: unless-stopped
+    ports:
+      - "3456:3456"
+    volumes:
+      - ./data:/app/data
+      - ./certs:/app/certs
+    environment:
+      - PORT=3456
+      - HOST=0.0.0.0
+      - HTTPS=true
+      # Uncomment to require a Bearer token when exposed over LAN/internet:
+      # - JOURNAL_TOKEN=change-me-to-a-long-secret

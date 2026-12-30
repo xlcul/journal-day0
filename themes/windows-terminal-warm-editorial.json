@@ -1,0 +1,46 @@
+{
+  "$comment": "Windows Terminal Warm Editorial Ink color scheme + Earthy Charcoal window theme. Copy `schemes[0]` into `schemes` and `themes[0]` into `themes` in Windows Terminal settings.json, then set `profiles.defaults.colorScheme` to 'Warm Editorial Ink' and top-level `theme` to 'Earthy Charcoal'.",
+  "schemes": [
+    {
+      "name": "Warm Editorial Ink",
+      "background": "#141413",
+      "foreground": "#ebe6dc",
+      "cursorColor": "#d4975a",
+      "selectionBackground": "#353430",
+      "black": "#1b1a18",
+      "red": "#c4746e",
+      "green": "#8da379",
+      "yellow": "#d4a65a",
+      "blue": "#7a95a8",
+      "purple": "#a88fa8",
+      "cyan": "#7da69e",
+      "white": "#ebe6dc",
+      "brightBlack": "#6b6860",
+      "brightRed": "#d48780",
+      "brightGreen": "#9fb58c",
+      "brightYellow": "#e0b66e",
+      "brightBlue": "#8fa8ba",
+      "brightPurple": "#b8a0b8",
+      "brightCyan": "#8eb8b0",
+      "brightWhite": "#faf9f5"
+    }
+  ],
+  "themes": [
+    {
+      "name": "Earthy Charcoal",
+      "window": {
+        "applicationTheme": "dark",
+        "useMica": false
+      },
+      "tabRow": {
+        "background": "#1A1816FF",
+        "unfocusedBackground": "#141210FF"
+      },
+      "tab": {
+        "background": "terminalBackground",
+        "unfocusedBackground": "#24201CFF",
+        "showCloseButton": "hover"
+      }
+    }
+  ]
+}
